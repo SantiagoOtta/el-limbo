@@ -1,6 +1,6 @@
 # El Limbo
 
-Juego de rol por turnos hecho en **java** con interfaz **Swing**.
+Juego de rol por turnos hecho en **Java** con interfaz **Swing**.
 
 Sos el Verdugo, un alma que despierta en el Limbo sin memoria. Recorrés bosques generados aleatoriamente, peleás contra Sombras de cuatro elementos y juntás recuerdos para abrir las puertas del castillo y enfrentar al Juez del Limbo.
 
@@ -46,7 +46,7 @@ La memoria técnica y el diagrama de clases están en [`docs/`](docs).
 
 ## Autores
 
-Trabajo practico final de Paradigma Orientado a Objetos, Uade, 2º cuatrimestre 2026.
+Trabajo práctico final de Paradigma Orientado a Objetos, UADE, 2º cuatrimestre 2026.
 
 - Santiago Diego Otta Mendez
 - Santiago Agustin Elcano
