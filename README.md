@@ -34,8 +34,6 @@ java -jar el-limbo.jar
 
 ## Que contiene
 
-## Qué tiene adentro
-
 - Herencia, clases abstractas e interfaces (`Enemigo`, `Recuerdo`, `Interactuable`).
 - Patrón Composite: un grupo de enemigos se usa igual que un enemigo solo.
 - Bosque generado con recursión.
